@@ -1,3 +1,5 @@
+
+
 TinyHttpService
 ===============
 
@@ -21,7 +23,7 @@ TinyHttpService
         Console.WriteLine(context.Request.Body.ToString());
   
         //如果你的程序是wpf程序，需要控制UI元素，你需要使用:
-        //Element.Dispatcher.Invoke方法或者Elment.Dispatcher.BeginInvoke方法
+        //Element.Dispatcher.Invoke方法或者Element.Dispatcher.BeginInvoke方法
         return new ContentResult("haha");
     });
 
